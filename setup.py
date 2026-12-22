@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="smaclite",
-    version="0.0.1",
+    version="0.0.2",
     description="SMAClite environment",
     author="Adam Michalski",
     url="https://github.com/micadam/smaclite",
@@ -13,7 +13,7 @@ setup(
         "Programming Language :: Python :: 3.9",
         "Programming Language :: Python :: 3.10",
     ],
-    install_requires=["numpy", "gymnasium", "pygame", "scikit-learn", "Rtree==1.0.0"],
+    install_requires=["numpy", "gymnasium", "pygame", "scikit-learn", "Rtree>=1.0"],
     extras_require={"test": ["pytest"]},
     include_package_data=True,
 )
